@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">অটোমেশন বাংলা</string>
+    <string name="app_subtitle">কোড থেকে ভিডিও — মোশন গ্রাফিক্সের পেশাদার অ্যাপ</string>
+    <string name="gate_tagline">কোড পেস্ট করুন, ভিডিও তৈরি হয়ে যাবে</string>
+    <string name="activate_btn">সক্রিয় করুন</string>
+    <string name="how_to_get_license">লাইসেন্স কীভাবে পাবেন</string>
+    <string name="export_btn">এক্সপোর্ট</string>
+    <string name="new_project_btn">নতুন প্রজেক্ট</string>
+    <string name="admin_panel_title">অ্যাডমিন প্যানেল</string>
+</resources>

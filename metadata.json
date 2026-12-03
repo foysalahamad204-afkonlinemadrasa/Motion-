@@ -1,0 +1,6 @@
+{
+  "name": "অটোমেশন বাংলা",
+  "description": "কোড থেকে ভিডিও — মোশন গ্রাফিক্সের পেশাদার অ্যাপ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
